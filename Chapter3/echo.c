@@ -1,30 +1,17 @@
-#include <stdio.h>
 #include <stdlib.h>
+#include <stdio.h>
+#include <stdbool.h>
 
-// Reads dog name from keyboard
-void getDogName(char* buffer, size_t size) {
-    
-    printf("Enter the dog's name: ");
-    
-    fgets(buffer, size, stdin);
-}
-
-
-// Reads dog age from keyboard
-int getDogAge(void) {
-    int age;
-    printf("Enter the dog's age: ");
-    scanf("%d", &age);
-    //age = atoi(dogAge);
-    return age;
-}
-
-int main(void) {
-    char dogName[100];
-    getDogName(dogName, sizeof(dogName));
-    int age = getDogAge() * 7;
-
-    printf("Dog name is: %s. It's age in human years is: %d", dogName, age);
-
+int main() {
+    char c = 'a';
+    short s = 0xbeef;
+    int i = 100000;
+    long l = 100000000L;
+    long long ll = 60000000000LL;
+    printf("A char is %lu bytes\n", sizeof(c));
+    printf("A short is %lu bytes\n", sizeof(s));
+    printf("An int is %lu bytes\n", sizeof(i));
+    printf("A long is %lu bytes\n", sizeof(l));
+    printf("A long long is %lu bytes\n", sizeof(ll));
     return EXIT_SUCCESS;
 }
